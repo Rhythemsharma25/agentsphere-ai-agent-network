@@ -1,0 +1,9 @@
+AgentSphere Registered Agent IDs
+
+Swiggy Agent: 6f16b710-9dc8-440a-b671-9b3c17651710
+Bajaj Auto Agent: a2d2dd3f-a515-4e0a-abef-07bfa1befb8c
+HDFC Bank Agent: 2d154ee2-b0a2-4bd4-8af6-dda4b7b8fac8
+PhonePe Agent: 5851a0ad-5bfd-44b4-89cb-f10ebdb2fbbd
+ResearchBot Agent: 86da02da-1bf1-4fdb-b81e-b9bc0b4b5844
+
+API keys are stored separately and must never be committed.
